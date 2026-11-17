@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <main>
+        <h1>Fonts en typografie</h1>
+
+        <section>
+            <h2>leg de volgende begrippen uit:</h2>
+
+            <article>
+                <h3>basisregels leesbare teksten</h3>
+                <p>om een tekst goed leesbaar te krijgen moet die minstens 16 pixels hoog zijn en een line-height van 1.4 hebben. Daarbij moeter er rond de 10 to 14 woorden per regel zijn.</p>
+            </article>
+
+            <article>
+                <h3>font stack</h3>
+                <p>
+                    de dont-stack wil volgens mij zeggen dat je fallbacks moet toevoegen aan een custom/zelf geimporteerd of gekozen font. Voor het geval die fonts om de één of andere reden niet werken. Bijvoorbeeld <code>font-family: "font-naam", "verdana", sans-serif;</code> font-naam is hier onze custom font. Als die niet werkt gaat die verder naar Verdana. Als die niet werkt gaat die naar de volgende. In dit geval een Generiek Font
+                </p>
+            </article>
+
+            <article>
+                <h3>Generieke Fonts</h3>
+                <p>
+                    Generieke fonts zijn standaard fonts die altijd werken omdat ze vragen naar de browser default: als je hier <code>sans-serif</code> zegt pakt de browser het default font zonder schreefletters
+                </p>
+            </article>
+
+            <article>
+                <h3>@font-face</h3>
+                <p>
+
+                </p>
+            </article>
+
+            <article>
+                <h3>verschillende length units</h3>
+                <p>
+                    Er zijn verschillende typen length units. De eerste waar ik over ga schrijven zijn de <i>absolute length units</i>. Deze units veranderen nooit. Voorbeelden hiervan zijn pixels (px) of centimeters (cm). Px wordt vaak gebruikt voor zeer kleine spacing dingetjes, en cm voor als de website geprint gaat worden.
+                </p>
+                <p>
+                    De bij FDND meest gebruikte units zijn de <i>font-relative units.</i> Deze units veranderen mee met de lettergrootte. Dit is bijvoorbeeld em of rem. Deze units zijn handig omdat, als de textgrootte verandert, groeien of krimpen elementen met dit soort units mee (bijvoorbeeld met in- en uitzoomen)
+                </p>
+                <p>
+                    tot slot zijn er ook viewport relative units. Deze units groeien mee met de schermgrootte. vw en vh bijvoorbeeld. Deze staan voor viewport-width en viewport-height. op een kleiner scherm worden deze elementen ook kleiner, bijvoorbeeld.
+                </p>
+            </article>
+        </section>
+
+        <section>
+            <h2>afspraken over hoe en wanneer we verder gaan aan gezamelijk stylesheet</h2>
+            <p>
+                de voornaamste afspraak die wij gemaakt hebben hierover is dat als we een aanpassing willen maken, we eerst een issue aanmaken en iedereen in dit issue moeten taggen.
+            </p>
+        </section>
+    </main>
+</body>
+</html>
