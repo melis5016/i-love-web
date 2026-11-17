@@ -137,6 +137,27 @@ main{
     }
 }
 
+.genderlabel{
+        padding-inline: .3em;
+        padding-block: .4em;
+        border-radius: 0 .4em .4em 0;
+
+
+        &:hover, &:has(:focus-visible){
+        outline: none;
+        background-color: var(--accent);
+        color: white;
+    }
+}
+
+.genderer{
+        appearance: none;
+
+    &:hover, &:has(:focus-visible){
+        outline: none;
+    }
+}
+
 .mc {
     height: 95vh;
     position: fixed;
