@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/styles/global.css">
+    <title>Document</title>
+</head>
+<body>
+    <main>
+        <h1>workshop 18 november - formulieren</h1>
+
+        <!-- NIET VERGETEN: Per vraag een demo'tje maken -->
+
+        <section>
+            <h2>waarom heeft elke input een label nodig?</h2>
+            <p>zonder label is het onduidelijk wat voor input het is. in plaats hiervan een placeholder gebruiken is ook slecht ontwerp omdat als je iets invult is de placeholder <i>weg</i> en is het weer onduidelijk wat voor input het is.</p>
+
+            <fieldset>
+                <legend>demo</legend>
+                <input type="text" placeholder="slecht design :(">
+                <br>
+                <label>
+                    hier wat tekst :)
+                    <input type="text">
+                </label>
+            </fieldset>
+        </section>
+        <section>
+            <h2>wat doe je met attribuuttypes autocomplete inputmode en enterkeyhint? </h2>
+            <p>
+                volgens mij komen deze allemaal in het <code>input</code> html element te staan. autocomplete zorgt dat hiervoor ingevulde as=ntwoorden met deze autocomplete value als suggesties opkomen (bijvoorbeeld voornaam)
+            </p>
+            <p>
+                inputmode heeft controle over wat voor toetsenbord er op mobiel verschijnt. Als dit op email is ingesteld krijg je een toetsenbordje met een @ symbool
+            </p>
+            <p>
+                enterkeyhint "styled" specifiek de enter-knop van het digitale tetsenbord op de telefoon, als ik het goed begrijp
+            </p>
+
+            <fieldset>
+                <legend>demo</legend>
+                <label>
+                    voornaam:
+                <input type="text" autocomplete="given-name" inputmode="url" enterkeyhint="send">
+                </label>
+            </fieldset>
+        </section>
+
+        <section>
+            <h2>wat zijn fieldsets en legends?</h2>
+            <p>een fieldset is een soort section binnen een formulier die gebruikt kan worden om een lang formulier op te delen in kleinere stukjes/hoofdstukjes. de legend is de naam van dat stukje/hoofdstukje. Op die manier lijkt het heel erg op een section met een heading</p>
+
+            <fieldset>
+                <legend>dit is een legend</legend>
+                dit is de fieldset (de border geeft het aan)
+            </fieldset>
+        </section>
+        
+        <section>
+            <h2>wat doen Required, maxlength min, max en step allemaal precies</h2>
+            <p>
+                required zorgt dat je de form niet mag submitten zonder dit veld in te vullen
+            </p>
+            <p>
+                max-length wil zeggen dat de user input niet langer mag zijn dan zoveel karaketers, bijvoorbeeld <code>maxlength="100"</code>, wat zorgt dat 100 karakters het maximum is.
+            </p>
+            <p>
+                min is de minimumwaarde van een nummer input
+            </p>
+            <p>
+                max is de maximumwaarde van een nummer input
+            </p>
+            <p>
+                step: nummer inputs hebben een knpje naar boven en knopje naar beneden. Step stelt in met hoeveel de input naar boven of beneden gaat (default is 1)
+            </p>
+
+            <fieldset>
+                <legend>bwa</legend>
+                <label>
+                    nummer: (min is 2 max is 20 step is 2, required trouwens ook)
+                    <input type="number" required min="2" max="20" step="2">
+                </label>
+            </fieldset>
+        </section>
+
+          <!-- wat doen required, maxlength, min, max, step? -->
+           <!-- welke input pseudoclasses ken je nog niet? maak een paar demo's -->
+    </main>
+</body>
+</html>
