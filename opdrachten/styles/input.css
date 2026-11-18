@@ -15,6 +15,7 @@ input[type="color"]{
     appearance: none;
     background-color: darksalmon;
     border-radius: 2rem 0 ;
+    border: 5px dashed lightblue;
 }
 
 /* chromium */
