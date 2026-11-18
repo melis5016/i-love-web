@@ -7,19 +7,23 @@ fieldset {
     flex-direction: column;
 }
 
+/*********************/
+/* MARK: Color input */
+/*********************/
+
 input[type="color"]{
     appearance: none;
     background-color: darksalmon;
     border-radius: 2rem 0 ;
-
-    
 }
 
+/* chromium */
 ::-webkit-color-swatch{
     appearance: none;    
     border-radius: 0 2rem ;
 }
 
+/* FireFox */
 ::-moz-color-swatch{
     appearance: none;    
     border-radius: 0 2rem ;
