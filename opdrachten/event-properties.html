@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <main>
+        <button>dit is een button</button>
+        <p>kijk in de console</p>
+    </main>
+    <script>
+        const button = document.querySelector("button");
+
+        button.addEventListener("click", (event) => {
+        console.clear();
+        console.log(event.type);      // "click"
+        console.log(event.target);    // element clicked
+        console.log(event.timeStamp); // when element was created
+
+        console.log("mouse events:")
+        console.log(event.screenX) //horizontale positie van de pointer
+        console.log(event.offsetX); // horizontale positie van de pointer, in relatie tot de rand van de padding van het element
+        console.log(event.altKey); // geeft true terug op een alt+klik, geeft anders false terug
+        console.log(event.shiftKey) // geeft true terug bij een shift+klik, en anders false
+        });
+
+        const array = new Array;
+
+        document.addEventListener("keydown", (event) => {
+            const keyName = event.key;
+            // console.log(keyName)
+            array.push(keyName);
+            console.log(array.join(""))
+        })
+
+    </script>
+</body>
+</html>
