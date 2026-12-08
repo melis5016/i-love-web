@@ -1,0 +1,9 @@
+*{
+    color-scheme: light dark;
+}
+
+body {
+    max-width: 600px;
+    margin: auto; /*automatisch centreren*/
+    padding: 1em;
+}
