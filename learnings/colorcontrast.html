@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <hgroup>
+        <h1>een kleurcontrast checker bouwen</h1>
+        <p>
+            voor mijn opdracht zou het cool zijn om een kleurcontrast checker te bouwen, dus hier documenteer ik mijn proces van hoe ik leer te    begrijpen hoe color contrast daadwerkelijk werkt
+        </p>
+    </hgroup>
+
+    <section>
+        <h2>Contrast meten</h2>
+        <p>
+            Contrast wordt altijd gemeten in een verhouding van iets staat-tot-1 (bijvoorbeeld 6:1, 12:1) Ik heb me sinds de eerste keer dat ik hiervan heb gehoord afgevraagd wat dit betekent. blijkbaar krijg je dit getal door de <i>relative luminance</i> (+0.05) van de lichtste kleur deelt door die van de donkerste kleur. De formule is dus:
+            <br>
+            <span> (L1 + 0.05) / (L2 +0.05) </span>
+        </p>
+
+        <p><i>Relative Luminance</i> wil zeggen hoe licht een kleur is, met 1 als het witste wit en 0 als het donkerste zwart. als je compleet zwarte tekst zou hebben, zou je de dus delen door nul zonder die 0.05 die je aan allebei toevoegt.</p>
+    </section>
+
+    <section>
+        <h2>Relative Luminance</h2>
+    </section>
+
+    <section>
+        <h2>bronnen</h2>
+        <li>
+            <a href="https://www.w3.org/WAI/WCAG21/Understanding/contrast-minimum.html">w3.org contrast minimmum</a>
+        </li>
+    </section>
+</body>
+</html>
