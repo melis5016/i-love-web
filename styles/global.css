@@ -15,10 +15,12 @@
     /* kotone's kleuren */
     --pink-bg-color: #FF749D;
     --pink-accent: #690000;
+    --pink-tertiary: #F9BDD7;
 
     /* makoto's kleuren */
     --blue-bg-color: #2392FD;
     --blue-accent: #013C5E;
+    --blue-tertiary: #ADE1F9;
 
     /* default is kotone */
     --bg-color: var(--pink-bg-color);

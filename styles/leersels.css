@@ -1,3 +1,7 @@
+body {
+    background-color: var(--bg-color);
+}
+
 .mc {
     height: 95vh;
     position: fixed;
