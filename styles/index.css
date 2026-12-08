@@ -67,8 +67,9 @@ header {
 h1 {
     color: var(--yellow);
     font-size: 3rem;
+    translate: -0.2ch 0;
     &::first-letter{
-        text-shadow: -.1em 0px var(--yellow);
+        font-size: 4rem;
     }
 }
 
