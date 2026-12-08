@@ -26,3 +26,8 @@
 
     --yellow: #FFCB44;
 }
+
+body{
+    font-family: chiaro, fantasy;
+    min-height: 100vh;
+}

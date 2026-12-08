@@ -1,14 +1,12 @@
 
 
 body{
-    font-family: chiaro, fantasy;
     background: 
     radial-gradient( 150% 165%
         at -20% 120%,
         var(--bg-color) 75%, 
         var(--accent) calc(75% + 2px)
     );
-    min-height: 100vh;
     display: grid;
     grid-template-columns: 2rem 1fr;
     grid-template-rows: 4rem 1fr;
