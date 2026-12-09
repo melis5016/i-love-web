@@ -1,5 +1,12 @@
 body {
-    background-color: var(--bg-color);
+    background: linear-gradient(
+        var(--accent) 7%,
+        var(--bg-color) 7% 14%,
+        var(--pink-tertiary) 14% 93%,
+
+        var(--bg-color) 93%
+
+    )
 }
 
 .mc {

@@ -33,3 +33,7 @@ body{
     font-family: chiaro, fantasy;
     min-height: 100vh;
 }
+
+nav a{
+    display: block;
+}
