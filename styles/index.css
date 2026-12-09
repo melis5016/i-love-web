@@ -14,18 +14,7 @@ body{
         "yellowbar header"
         "yellowbar main";
 
-    &:has(.genderer:checked){ /* als de genderer aangevinkt is, verander de kleuren */
-        --bg-color: var(--blue-bg-color);
-        --accent: var(--blue-accent);
-
-        .kotone{
-            display: none;
-        }
-
-        .makoto{
-            display: unset;
-        }
-    }
+    
 }
 
 header {

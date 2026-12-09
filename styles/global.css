@@ -26,6 +26,7 @@
         /* default is kotone */
         --bg-color: var(--pink-bg-color);
         --accent: var(--pink-accent);
+        --tertiary: var(--pink-tertiary);
 
         --yellow: #FFCB44;
     }
@@ -70,3 +71,17 @@
             }        
     }
 }
+
+&:has(.genderer:checked){ /* als de genderer aangevinkt is, verander de kleuren */
+        --bg-color: var(--blue-bg-color);
+        --accent: var(--blue-accent);
+        --tertiary: var(--blue-accent);
+
+        .kotone{
+            display: none;
+        }
+
+        .makoto{
+            display: unset;
+        }
+    }
