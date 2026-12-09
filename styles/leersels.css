@@ -5,8 +5,32 @@ body {
         var(--pink-tertiary) 14% 93%,
 
         var(--bg-color) 93%
+    );
 
-    )
+}
+
+main{
+    translate: 0 40vh; /* zeer slechte methode, verander dit TODO: verander dit */
+    display: grid;
+    grid-template-columns: 2lh 1fr;
+    grid-template-rows: 1fr 2lh;
+    grid-template-areas: 
+    "title nav"
+    "blank description";
+}
+
+h1{
+    grid-area: title;
+    writing-mode: sideways-lr;
+      inline-size: 100%;
+}
+
+nav{
+    grid-area: nav;
+}
+
+.description{
+    grid-area: description;
 }
 
 .mc {
@@ -16,7 +40,7 @@ body {
     right: -25vh;
     z-index: -100; 
 
-    /* neem het bestaande plaatje, en maak het een enkele, berekende kleur met filter. met brightness(0) maken we hem zwart. daarna geven we sepia mee zodat hue-rotate gaat werken, en de rest van de parameters zijn er om tot deze specifieke kleur te komen */
+    /* neem het bestaande plaatje, en maak het een enkele, berekende kleur via filter. met brightness(0) maken we hem zwart. daarna geven we sepia mee zodat hue-rotate gaat werken, en de rest van de parameters zijn er om tot deze specifieke kleur te komen */
     /* bron: https://codepen.io/sosuke/pen/Pjoqqp */
     filter: brightness(0) saturate(100%) invert(10%) sepia(84%) saturate(2910%) hue-rotate(349deg) brightness(94%) contrast(117%);
 
