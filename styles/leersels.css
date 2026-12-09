@@ -22,11 +22,17 @@ main{
 h1{
     grid-area: title;
     writing-mode: sideways-lr;
-      inline-size: 100%;
+    inline-size: 100%;
+    color: var(--bg-color);
 }
 
 nav{
     grid-area: nav;
+}
+
+a:hover, a:focus{
+        color: var(--yellow)
+    
 }
 
 .description{
