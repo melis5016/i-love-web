@@ -1,0 +1,21 @@
+fieldset{
+    &:has(:user-valid) > label::before{
+        content: ":]";
+        
+    }
+}
+
+input{
+    background-color: pink;
+
+    &:user-valid{
+        
+        /* border: 2px dotted green; */
+        background-color: green;
+        color: white;
+    }
+    &:user-invalid{
+        border: 2px dotted red;
+    }
+}
+
