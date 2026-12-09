@@ -1,6 +1,6 @@
 fieldset{
     &:has(:user-valid) > label::before{
-        content: ":]";
+        content: ":]" / "correct!";
         
     }
 }
